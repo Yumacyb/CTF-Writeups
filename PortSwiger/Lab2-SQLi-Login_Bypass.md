@@ -23,7 +23,7 @@ PortSwigger SQL Injection Lab 2 - 登录绕过（Login Bypass）
 (5) 将 username 修改为：administrator'-- -
 (6) 放行请求。
 (7)服务器返回重定向，成功以 administrator 身份登录，靶场显示 Solved。
-<img width="2560" height="1600" alt="lab2_web_solved(0)" src="https://github.com/user-attachments/assets/5f2b2b22-bf07-434f-a53d-9b63738304e7" />
+<img width="2560" height="1600" alt="lab2_web_solved(0)" src="https://github.com/user-attachments/assets/24a305c8-e826-44f5-bd8b-08061cf96aaa" />
 4. Python 自动化脚本
 脚本位置：
 Security-Scripts/SQLi/sqli-lab-02.py

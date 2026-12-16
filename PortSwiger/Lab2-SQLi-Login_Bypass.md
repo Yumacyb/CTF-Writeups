@@ -47,4 +47,3 @@ SQL 注入中，-- 是注释符，-- 后必须有空格，否则可能不生效�
 遇到 CSRF Token 时，自动化脚本不能只发 POST，要先 GET 页面提取 token。
 requests.Session() 可以自动保持 Cookie，模拟浏览器连续会话。
 判断登录是否成功，可以寻找响应中的特征字符串，例如 "Log out"。判断登录是否成功，可以寻找响应中的特征字符串，例如 "Log out"。
-截图和报告中必须对真实靶场 URL、Cookie、session 等信息打码。

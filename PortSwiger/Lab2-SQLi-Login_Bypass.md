@@ -22,7 +22,7 @@ PortSwigger SQL Injection Lab 2 - 登录绕过（Login Bypass）
 (4) 拦截到 POST /login 请求，找到请求体中的 username 参数。
 (5) 将 username 修改为：administrator'-- -
 (6) 放行请求。
-7. 服务器返回重定向，成功以 administrator 身份登录，靶场显示 Solved。
+(7)服务器返回重定向，成功以 administrator 身份登录，靶场显示 Solved。
    <img width="2560" height="1600" alt="lab2_web_solved" src="https://github.com/user-attachments/assets/b56098c2-ba1b-4af1-8319-d991fcc482d6" />
 4. Python 自动化脚本
 脚本位置：
@@ -31,7 +31,7 @@ Security-Scripts/SQLi/sqli-lab-02.py
 (1)使用 requests.Session() 保持 Cookie 会话。
 (2)先 GET /login，用 BeautifulSoup 提取页面中的 csrf token。
 (3)将 csrf、恶意用户名 administrator'-- -、任意密码一起 POST 到 /login。
-(4)检查响应文本中是否出现 "Log out"，判断是否成功登录。
+(4)检查响应文本中是否出现 "Log out",判断是否成功登录。
 (5)通过 Burp 代理观察完整请求链。 
 运行命令：python sqli-lab-02.py "https://<YOUR-LAB-ID>.web-security-academy.net/login" "administrator'-- -"
 终端输出：[+]SQL injection successful!We have logged in as the administrator user.

@@ -13,9 +13,8 @@ PortSwigger SQL Injection Lab 2 - 登录绕过（Login Bypass）
  Payload 拆解：
  单引号 ' 提前闭合原本 username 的单引号。
 -- 后面接空格是 SQL 注释符，将后面的 ' AND password = 'randomtext' 全部注释掉。
-末尾再加一个 - 是为了保证 -- 后面的空格不被 HTTP/表单解析吞掉，使注释符稳定生效。
 最终数据库实际执行的逻辑等价于：SELECT * FROM users WHERE username = 'administrator'
- 只要 administrator 用户存在，就会直接返回该用户记录，密码验证被完全绕过。
+只要 administrator 用户存在，就会直接返回该用户记录，密码验证被完全绕过。
 3. 手工验证过程
 (1)打开靶场登录页面。
 (2)开启 Burp Suite 拦截。

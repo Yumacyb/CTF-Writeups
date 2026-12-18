@@ -17,7 +17,7 @@
 
 ## 3. 手工抓包验证过程
 使用 Burp Suite 拦截请求，修改 category 参数并放行。
-<img width="2560" height="1600" alt="sqli_lab1_burp" src="https://github.com/user-attachments/assets/3b4c4748-83fd-44a0-b195-f0f3e6d19a2c" />
+![Uploading sqli_lab1_burp.png…]()
 *（如上图所示，将参数修改为 `Gifts'%20OR%201=1--` 后，服务器返回 200 OK。）*
 
 ## 4. 网页端通关验证

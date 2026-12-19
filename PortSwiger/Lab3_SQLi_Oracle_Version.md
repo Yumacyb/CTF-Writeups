@@ -28,7 +28,8 @@ SELECT ... FROM products WHERE category = '用户输入'
 Accessories' union select null,banner from v$version-- -
 页面显示 Oracle 版本字符串，右上角变为绿色 Solved。
 <img width="2560" height="1600" alt="lab3_web_solved" src="https://github.com/user-attachments/assets/1a35f7c2-769f-4946-b2ce-012b6dd42e2e" />
-4. Python 自动化脚本验证
+<img width="2560" height="1600" alt="lab3_burp_version" src="https://github.com/user-attachments/assets/c6e61498-125f-46af-a9b2-34083d52f078" />
+5. Python 自动化脚本验证
 脚本位置：
 Security-Scripts/SQLi/sqli-lab-03.py
 运行命令：
@@ -36,7 +37,7 @@ python sqli-lab-03.py "https://<YOUR-LAB-ID>.web-security-academy.net" "Accessor
 终端输出：
 [+]SQL注入成功！成功获取Oracle数据库版本。
 <img width="2560" height="1600" alt="lab3_python_success" src="https://github.com/user-attachments/assets/17995883-1028-439a-a2bb-76fd2334fc3b" />
-5. 关键知识点与踩坑总结
+6. 关键知识点与踩坑总结
 Oracle 注入必须使用 FROM dual。
 Oracle 版本查询视图是 v$version，字段是 banner。
 UNION SELECT 列数必须和原查询一致，原查询是 2 列，因此用 banner,null 或 null,banner 占位。

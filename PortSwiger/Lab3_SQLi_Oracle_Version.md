@@ -42,4 +42,9 @@ Oracle 版本查询视图是 v$version，字段是 banner。
 UNION SELECT 列数必须和原查询一致，原查询是 2 列，因此用 banner,null 或 null,banner 占位。
 在 Burp Repeater 的 Raw 请求行手改容易破坏 HTTP 请求行格式导致 Protocol error，建议在 Params 面板修改参数，让 Burp 自动处理编码。
 PowerShell 中 version 会被当成变量展开，直接传参会把 vversion 截断成 v，导致 500。需要用反引号转义 v`$version，或改用单引号/写死 payload。
+脚本判断成功条件不能只用 Oracle Database 或 CORE，因为题目页面本身就有这些提示字符串，容易误判。应检查状态码 200、排除 Internal Server Error，并确认商品区出现完整版本 banner 或页面出现 is-solved。
+Oracle 版本查询视图是 v$version，字段是 banner。
+UNION SELECT 列数必须和原查询一致，原查询是 2 列，因此用 banner,null 或 null,banner 占位。
+在 Burp Repeater 的 Raw 请求行手改容易破坏 HTTP 请求行格式导致 Protocol error，建议在 Params 面板修改参数，让 Burp 自动处理编码。
+PowerShell 中 version 会被当成变量展开，直接传参会把 vversion 截断成 v，导致 500。需要用反引号转义 v`$version，或改用单引号/写死 payload。
 脚本判断成功条件不能只用 Oracle Database 或 CORE，因为题目页面本身就有这些提示字符串，容易误判。应检查状态码 200、排除 Internal Server Error，并确认商品区出现完整版本 banner 或页面出现 is-solved。 

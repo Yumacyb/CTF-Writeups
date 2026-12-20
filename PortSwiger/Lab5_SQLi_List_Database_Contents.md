@@ -130,7 +130,8 @@ python sqli-lab-05.py "https://<YOUR-LAB-ID>.web-security-academy.net" "Pets' un
 [*] 正在自动登录 administrator...
 [+] 登录成功，实验已 Solved。
 
-![Python自动登录成功](Images/lab5_python_login_success.png)
+<img width="2560" height="1600" alt="lab5_python_login_success" src="https://github.com/user-attachments/assets/d22f0b0d-1ebe-4412-a973-0c005a40e2b7" />
+
 
 这样完成了“注入查密码 → 自动登录 → 验证 Solved”的完整闭环。
 

@@ -111,8 +111,6 @@ python sqli-lab-05.py "https://<YOUR-LAB-ID>.web-security-academy.net" "Pets' un
 [*] 状态码: 200
 [+]SQL注入成功！成功获取数据库内容。
 
-<img width="2560" height="1600" alt="lab5_python_login_success" src="https://github.com/user-attachments/assets/74d343ee-734b-42fd-aaea-5b23fcf7a591" />
-
 
 ## 5. 自动登录闭环
 

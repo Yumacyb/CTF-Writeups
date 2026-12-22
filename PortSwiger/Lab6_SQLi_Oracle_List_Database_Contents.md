@@ -79,9 +79,9 @@ unaqgu1gp3m2ebe9fjyv
 
 进入 My account，用户名 administrator，密码 unaqgu1gp3m2ebe9fjyv，登录成功后靶场右上角变绿色 Solved。
 
+<img width="2560" height="1600" alt="lab6_web_solved" src="https://github.com/user-attachments/assets/43cd9525-595b-4b2d-95e6-b902864cbe22" />
 
-
-
+<img width="2560" height="1600" alt="lab6_burp-admin-password" src="https://github.com/user-attachments/assets/e3a1d267-e6e2-4835-a9c7-9843593768f7" />
 
 
 ## 4. Python 自动化脚本验证
@@ -102,7 +102,7 @@ python sqli-lab-06.py "https://<YOUR-LAB-ID>.web-security-academy.net" "Pets' un
 [*] 正在自动登录 administrator...
 [+] 登录成功，实验已 Solved。
 
-
+<img width="2560" height="1600" alt="lab6-python-login-success" src="https://github.com/user-attachments/assets/540a3431-8eec-459a-845b-c95ec98ac1cc" />
 
 
 ## 5. 自动登录闭环
@@ -127,7 +127,6 @@ PowerShell 传参时不要重复传 URL，只传一个 URL 和一个 payload。
 脚本只查密码不会让实验 Solved；实验 Solved 需要真正以 administrator 登录。
 脚本判断不能只判断 administrator，因为题目提示区本身有该词；应判断状态码 200、排除错误页，并确认商品区出现当前密码字符串或登录后页面出现 Your username is: administrator / is-solved。
 登录判断必须写 "Your username is: administrator"，少冒号或写错空格会失败。
-
 脚本只查密码不会让实验 Solved；实验 Solved 需要真正以 administrator 登录。
 脚本判断不能只判断 administrator，因为题目提示区本身有该词；应判断状态码 200、排除错误页，并确认商品区出现当前密码字符串或登录后页面出现 Your username is: administrator / is-solved。
 登录判断必须写 "Your username is: administrator"，少冒号或写错空格会失败。
